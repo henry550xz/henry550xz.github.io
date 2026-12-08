@@ -1,0 +1,15 @@
+{
+  "episode": "sft-444",
+  "id": 444,
+  "task": 8,
+  "start": 44,
+  "language": "pick up the black bowl next to the plate and place it on the plate",
+  "success": true,
+  "steps": 109,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "a0cf4095acd81fad4020d350dce2023dcf5b633d604249d9ee50c093e8451b1c"
+  }
+}

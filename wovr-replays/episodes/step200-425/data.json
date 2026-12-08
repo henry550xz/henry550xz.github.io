@@ -1,0 +1,15 @@
+{
+  "episode": "step200-425",
+  "id": 425,
+  "task": 8,
+  "start": 25,
+  "language": "pick up the black bowl next to the plate and place it on the plate",
+  "success": true,
+  "steps": 108,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "2202787a16bf61d78bc02f4e9ec45e45f1259305c1e66c5cf248232307bca9ac"
+  }
+}

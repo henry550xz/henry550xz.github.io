@@ -1,0 +1,15 @@
+{
+  "episode": "sft-303",
+  "id": 303,
+  "task": 6,
+  "start": 3,
+  "language": "pick up the black bowl next to the cookie box and place it on the plate",
+  "success": false,
+  "steps": 512,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "297924fcfbfc60db6401e53cca25eee28a1312160c6003304dc809d634753ab5"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "episode": "step200-332",
+  "id": 332,
+  "task": 6,
+  "start": 32,
+  "language": "pick up the black bowl next to the cookie box and place it on the plate",
+  "success": false,
+  "steps": 512,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "8358b4f7f8ccf03e31738745ce5d3f8fb871f97835f57ead346ebc36aa461eec"
+  }
+}
