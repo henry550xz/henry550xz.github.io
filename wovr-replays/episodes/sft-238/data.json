@@ -1,0 +1,15 @@
+{
+  "episode": "sft-238",
+  "id": 238,
+  "task": 4,
+  "start": 38,
+  "language": "pick up the black bowl in the top drawer of the wooden cabinet and place it on the plate",
+  "success": false,
+  "steps": 512,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "44f8c6a2b77db5c73aa083daabd93b02d57c656ee449c34085442b4dd21e3fd6"
+  }
+}

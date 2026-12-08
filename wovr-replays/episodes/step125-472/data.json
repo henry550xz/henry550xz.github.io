@@ -1,0 +1,15 @@
+{
+  "episode": "step125-472",
+  "id": 472,
+  "task": 9,
+  "start": 22,
+  "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+  "success": true,
+  "steps": 104,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "b2567b415964e1934075a279a2b51e331bac2de1219e7cc56fb99513422c455d"
+  }
+}

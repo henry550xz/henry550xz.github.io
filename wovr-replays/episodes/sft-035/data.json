@@ -1,0 +1,15 @@
+{
+  "episode": "sft-035",
+  "id": 35,
+  "task": 0,
+  "start": 35,
+  "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "success": false,
+  "steps": 512,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "4a56a42c22f7776d55a0f7a9207b95d5a06816e51814030733697ea4a9cb2b57"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "episode": "sft-346",
+  "id": 346,
+  "task": 6,
+  "start": 46,
+  "language": "pick up the black bowl next to the cookie box and place it on the plate",
+  "success": true,
+  "steps": 105,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "df70c81254497078d11bf4c4312f8042cfd7079a3e1d260b6a994b52fbd57b3e"
+  }
+}

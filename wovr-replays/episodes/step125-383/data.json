@@ -1,0 +1,15 @@
+{
+  "episode": "step125-383",
+  "id": 383,
+  "task": 7,
+  "start": 33,
+  "language": "pick up the black bowl on the stove and place it on the plate",
+  "success": true,
+  "steps": 137,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "671d27449eee845a2b9c3e092f6256a982169d4dd3a21c6b53db63fc936d3869"
+  }
+}

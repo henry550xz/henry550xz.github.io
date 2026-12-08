@@ -1,0 +1,15 @@
+{
+  "episode": "step125-035",
+  "id": 35,
+  "task": 0,
+  "start": 35,
+  "language": "pick up the black bowl between the plate and the ramekin and place it on the plate",
+  "success": true,
+  "steps": 90,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "da8c5ef3b4e84a0d7dea9075343b2ac4f97e485a1dcf066728823af2635aa7d8"
+  }
+}

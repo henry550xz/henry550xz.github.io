@@ -1,0 +1,15 @@
+{
+  "episode": "sft-398",
+  "id": 398,
+  "task": 7,
+  "start": 48,
+  "language": "pick up the black bowl on the stove and place it on the plate",
+  "success": false,
+  "steps": 512,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "d1ba413027b94f883a791fb424b8e8f492d0c90cc3a5da87ceccf31d94d8079f"
+  }
+}

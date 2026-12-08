@@ -1,0 +1,15 @@
+{
+  "episode": "step125-256",
+  "id": 256,
+  "task": 5,
+  "start": 6,
+  "language": "pick up the black bowl on the ramekin and place it on the plate",
+  "success": true,
+  "steps": 100,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "c6a141ce7390c895058a431cddfa411e36626253f5aa6c1903905eadcf3b8cbb"
+  }
+}

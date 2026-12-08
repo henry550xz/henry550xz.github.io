@@ -1,0 +1,15 @@
+{
+  "episode": "sft-185",
+  "id": 185,
+  "task": 3,
+  "start": 35,
+  "language": "pick up the black bowl on the cookie box and place it on the plate",
+  "success": false,
+  "steps": 512,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "c1fe0c67a5260055154f63a3266b3e06e2260e51f7d25201714c6e2c755fb5f0"
+  }
+}

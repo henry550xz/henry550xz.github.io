@@ -1,0 +1,15 @@
+{
+  "episode": "sft-119",
+  "id": 119,
+  "task": 2,
+  "start": 19,
+  "language": "pick up the black bowl from table center and place it on the plate",
+  "success": true,
+  "steps": 86,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "caac7eda5feee1823e7a12019ff1ffab1f5ebfcd4ac687011a09873f7fb10bcc"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "episode": "sft-452",
+  "id": 452,
+  "task": 9,
+  "start": 2,
+  "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+  "success": true,
+  "steps": 108,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "40cc72af8b46e91d2ce43bd80d374b68fedfa40a4fa534486782e720bf5dfbc1"
+  }
+}

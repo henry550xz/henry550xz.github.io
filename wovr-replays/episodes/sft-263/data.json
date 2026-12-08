@@ -1,0 +1,15 @@
+{
+  "episode": "sft-263",
+  "id": 263,
+  "task": 5,
+  "start": 13,
+  "language": "pick up the black bowl on the ramekin and place it on the plate",
+  "success": false,
+  "steps": 512,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "cf5a0bdf762c1766cc26f12de5004697d8c7a8053cce53a5b51fc91d83f33ab7"
+  }
+}
