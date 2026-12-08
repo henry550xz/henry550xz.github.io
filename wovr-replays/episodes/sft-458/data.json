@@ -1,0 +1,15 @@
+{
+  "episode": "sft-458",
+  "id": 458,
+  "task": 9,
+  "start": 8,
+  "language": "pick up the black bowl on the wooden cabinet and place it on the plate",
+  "success": false,
+  "steps": 512,
+  "fps": 20,
+  "traces": [],
+  "signals_pending": true,
+  "files": {
+    "real.mp4": "f6ebc0e70befea6ab8c4ab7328f282a89a063b6d4ea078ddb66195b8226cd2c6"
+  }
+}
